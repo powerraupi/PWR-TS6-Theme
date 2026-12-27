@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#000000"/>
+<rect width="1200" height="72" fill="#141414"/>
+<path d="M0 72H1200" stroke="#DFFF1A" stroke-width="2"/>
+<path d="M42 22h28l-16 30H26z" fill="#DFFF1A"/>
+<text x="82" y="51" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="32" font-weight="700" font-style="italic">PWR</text>
+<text x="176" y="49" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21" letter-spacing="5">TEAMSPEAK EDITION</text>
+<rect x="28" y="98" width="270" height="530" rx="8" fill="#141414" stroke="#333333"/>
+<rect x="318" y="98" width="854" height="530" rx="8" fill="#0A0A0A" stroke="#333333"/>
+<rect x="28" y="98" width="5" height="46" rx="2" fill="#DFFF1A"/>
+<text x="54" y="139" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="24" font-weight="700">PWR COMMUNITY</text>
+<circle cx="58" cy="177" r="6" fill="#DFFF1A"/>
+<text x="76" y="183" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Server verbunden</text>
+<text x="52" y="236" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="18" font-weight="700">COMMUNITY</text>
+<text x="52" y="274" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Eingangshalle</text>
+<text x="52" y="311" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Allgemeiner Talk</text>
+<text x="52" y="366" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="18" font-weight="700">GAMING</text>
+<rect x="42" y="381" width="242" height="39" rx="4" fill="#242424"/>
+<rect x="42" y="381" width="4" height="39" rx="2" fill="#DFFF1A"/>
+<text x="60" y="407" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="17">Fortnite</text>
+<text x="60" y="452" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">7 Days to Die</text>
+<text x="60" y="489" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">EA FC</text>
+<rect x="342" y="119" width="806" height="52" rx="4" fill="#141414"/>
+<text x="367" y="152" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="21" font-weight="700">COMMUNITY / CHAT</text>
+<circle cx="390" cy="231" r="27" fill="#DFFF1A"/>
+<text x="381" y="239" fill="#000000" font-family="Arial,sans-serif" font-size="24" font-weight="700">P</text>
+<text x="433" y="225" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="20" font-weight="700">Powerraupi</text>
+<text x="433" y="257" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Willkommen in der PWR Community!</text>
+<text x="746" y="410" fill="#242424" font-family="Arial,sans-serif" font-size="110" font-weight="700" font-style="italic" text-anchor="middle">PWR</text>
+<rect x="344" y="553" width="804" height="54" rx="8" fill="#141414" stroke="#333333"/>
+<text x="371" y="587" fill="#999999" font-family="Arial,sans-serif" font-size="17">Nachricht schreiben ...</text>
+<path d="M1110 570l18 10-18 10z" fill="#DFFF1A"/>
+<text x="30" y="657" fill="#DFFF1A" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">PWR-DNA · #DFFF1A · #000000 · #141414</text>
+</svg>
