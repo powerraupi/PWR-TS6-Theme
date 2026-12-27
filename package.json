@@ -1,0 +1,27 @@
+{
+  "name": "PWR TeamSpeak Theme",
+  "description": "PWR-DNA theme for the TeamSpeak 6 client.",
+  "version": "0.1.0",
+  "identifier": "com.powerraupi.pwr.teamspeak",
+  "engines": {
+    "teamspeak": 1
+  },
+  "repository": {
+    "url": "https://github.com/powerraupi/PWR-TS6-Theme",
+    "directory": ".",
+    "type": "git"
+  },
+  "image": "preview.svg",
+  "license": "UNLICENSED",
+  "author": "Powerraupi",
+  "content": {
+    "themes": [
+      {
+        "name": "PWR Dark",
+        "source": "pwr-theme.css",
+        "image": "preview.svg",
+        "apiVersion": 1
+      }
+    ]
+  }
+}
