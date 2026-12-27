@@ -1,0 +1,31 @@
+/*
+ * PWR COMMUNITY – TeamSpeak 6 Theme
+ * V0.1.0 – first controlled visual prototype
+ * Only documented CSS theme extension surface; no client binaries or scripts.
+ */
+:root {
+  /* PWR-DNA */
+  --ts-primary-background: #000000;
+  --ts-primary-background-darker: #0A0A0A;
+  --ts-primary-background-darker-op95: rgba(10, 10, 10, .95);
+  --ts-primary-background-darker2: #141414;
+  --ts-primary-accent-color: #DFFF1A;
+  --ts-primary-font-color: #FFFFFF;
+  --ts-primary-font-color-invert: #000000;
+  --ts-divider-bg-color: rgba(255, 255, 255, .16);
+  --ts-panel-separator-color: #333333;
+  --ts-sidebar-connections-background: #141414;
+  --ts-sidebar-titlebar-background: #141414;
+  --ts-content-titlebar-background: #141414;
+  --ts-sidebar-background: #141414;
+  --ts-sidebar-titlebar-bg-color: #141414;
+  --ts-sidebar-titlebar-color: #FFFFFF;
+  --ts-sidebar-settings-item-highlight: #DFFF1A;
+  --ts-sidebar-search-background: #1A1A1A;
+  --ts-sidebar-footer-background: #141414;
+  --ts-brand-color: #DFFF1A;
+  --ts-brand-color-grn: #DFFF1A;
+  --ts-brand-color-bl: #DFFF1A;
+  --ts-brand-color-dk1: #141414;
+}
+/* Conservative first pass: preserve layout, spacing and interaction geometry. */
